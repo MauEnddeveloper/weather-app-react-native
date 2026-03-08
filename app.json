@@ -44,6 +44,19 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "4762ead5-2363-4200-a697-34a2323d81b7"
+      }
+    },
+    "owner": "mauverlon",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/4762ead5-2363-4200-a697-34a2323d81b7"
     }
   }
 }

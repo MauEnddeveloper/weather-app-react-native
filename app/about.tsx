@@ -20,7 +20,7 @@ export default function About() {
     </Text>
 
     <Text style={{ marginTop: 10, fontSize: 16 }}>
-        Datos obtenidos de:<br/> OpenWeather API <br/>Repositorio: GitHub.
+        Datos obtenidos de:{"\n"} OpenWeather API {"\n"}Repositorio: GitHub.
     </Text>
 
     </View>
