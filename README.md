@@ -1,6 +1,14 @@
-# Welcome to your Expo app 👋
+# Welcome to Clima app 
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+
+# Weather App
+
+Weather application made with React Native and Expo.
+
+## Screenshots
+<img width="318" height="772" alt="image" src="https://github.com/user-attachments/assets/2c2d90f4-b8d5-4a01-8edf-553247a524e1" />
+<img width="318" height="771" alt="image" src="https://github.com/user-attachments/assets/5a2be026-2116-4cb1-9bd8-e6a92ff69eef" />
 
 ## Get started
 
